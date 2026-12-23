@@ -1,0 +1,55 @@
+CRÉDITOS DE LAS FOTOS (Wikimedia Commons)
+
+Diapositiva 6 · foto-industrial-robots.webp
+  Factory Automation Robotics Palettizing Bread.jpg
+  Autor: KUKA Roboter GmbH, Bachmann
+  Licencia: Public domain (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg
+
+Diapositiva 10 · foto-fab-lab-project.webp
+  Fab lab aconcagua.jpg
+  Autor: Dbsnp
+  Licencia: CC BY-SA 4.0 (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:Fab_lab_aconcagua.jpg
+
+Diapositiva 10 · foto-laser-cutter.webp
+  LASER CUTTING MACHINE AT PTM SHOP.jpg
+  Autor: Ptmtechnology
+  Licencia: CC BY-SA 4.0 (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:LASER_CUTTING_MACHINE_AT_PTM_SHOP.jpg
+
+Diapositiva 10 · foto-workshop-teamwork.webp
+  Ciudadanos en FabLAB de LABNL.jpg
+  Autor: Ricardo Burnes / LABNL Lab Cultural Ciudadano (Citizen Cultural Lab Nuevo León, Mexico)
+  Licencia: CC BY-SA 4.0 (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:Ciudadanos_en_FabLAB_de_LABNL.jpg
+
+Diapositiva 11 · foto-notebook-pen-laptop.webp
+  Desk-laptop-notebook-pen (23958719819).jpg
+  Autor: www.Pixel.la Free Stock Photos
+  Licencia: CC0 (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+
+Diapositiva 21 · foto-it-taller-cnc.webp
+  TGFT25 Fadal CNC machines - Taylor Guitar Factory.jpg
+  Autor: Marcin Wichary
+  Licencia: CC BY 2.0 (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:TGFT25_Fadal_CNC_machines_-_Taylor_Guitar_Factory.jpg
+
+Diapositiva 34 · foto-it-plc.webp
+  Simatic S7-1200.JPG
+  Autor: UlrichAAB
+  Licencia: CC BY-SA 3.0 (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:Simatic_S7-1200.JPG
+
+Diapositiva 35 · foto-it-camion-minero.webp
+  Komatsu 930E Monster truck.jpg
+  Autor: Cvmontuy
+  Licencia: CC BY-SA 3.0 (imagen recortada)
+  https://commons.wikimedia.org/wiki/File:Komatsu_930E_Monster_truck.jpg
+
+Las demás imágenes foto-it-*.webp vienen del pptx «IT March Class - copia»; no se verificó su licencia.
+Los iconos icono-it-*.svg son de Font Awesome Free 6.7.2 (CC BY 4.0, color cambiado a blanco) · https://fontawesome.com
+
+Diapositivas 16 a 19 y 63 a 90: las imágenes foto-it-ab-*.webp vienen del pptx «IT April Class - copia». La fuente y la licencia
+que indica el propio pptx están anotadas junto a cada imagen en el código del HTML; no se verificaron.
